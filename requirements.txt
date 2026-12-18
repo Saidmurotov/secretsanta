@@ -1,0 +1,4 @@
+aiogram>=3,<4
+pillow>=10
+qrcode>=7
+pytest>=8
